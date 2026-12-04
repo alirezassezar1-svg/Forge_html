@@ -1,0 +1,15 @@
+root: source | package.json: true | html files: 6 | py: - | php: false
+── strategy: build
+$ npm install --no-audit --no-fund --legacy-peer-deps
+$ npm run build
+build attempt failed: build finished but no output folder with index.html found
+strategy build failed: build finished but no output folder with index.html found
+── strategy: serve
+$ npm ci --no-audit --no-fund --legacy-peer-deps
+$ npm run build
+serve: starting npm start
+strategy serve failed: server did not answer on any port: | B[39m[2m | [22m | [32mchunk-MM4F2HP5.mjs[39m  [2m | [22m[2mtask-lab[22m        [2m | [22m [36m91.27 kB[39m[2m | [22m | [32mchunk-4UHKKTO5.mjs[39m  [2m | [22m[2mresearch-lab[22m    [2m | [22m [36m58.24 kB[39m[2m | [22m | [32mchunk-BOVOCPXX.mjs[39m  [2m | [22m[2mmemory-lab[22m      [2m | [22m [36m47.19 kB[39m[2m | [22m | [32mchunk-QU34X357.mjs[39m  [2m | [22m[2mxhr2[22m            [2m | [22m [36m40.17 kB[39m[2m | [22m
+── strategy: static
+asset not inlined: favicon.ico
+static: 1 page(s) inlined
+DONE via "static" → /home/runner/work/Forge_html/Forge_html/outputs/mx9gwttp-language-intelligence-lab-advisor-presen.html (1.49 MB)
