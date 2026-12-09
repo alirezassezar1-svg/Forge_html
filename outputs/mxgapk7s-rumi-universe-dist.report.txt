@@ -1,0 +1,5 @@
+root: browser | package.json: false | html files: 1 | py: - | php: false
+── strategy: static
+esbuild bundle skipped: main-72TY3KIA.js Build failed with 1 error:
+static: 1 page(s) inlined
+DONE via "static" → /home/runner/work/Forge_html/Forge_html/outputs/mxgapk7s-rumi-universe-dist.html (15.49 MB)
